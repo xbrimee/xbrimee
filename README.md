@@ -1,39 +1,25 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.png">
-  <img alt="Noah Temeharo, étudiant en informatique, basé à Tahiti. Web : TypeScript, React, Node.js, MongoDB. Mobile : Android, Java, SQLite." src="assets/banniere-clair.png" width="100%">
-</picture>
-
-<br><br>
-
-Je conçois des applications web et mobiles de bout en bout, de la maquette jusqu'aux tests automatisés.
-Étudiant en licence informatique à l'Université de la Polynésie française, à Tahiti.
+<img src="assets/hero.png" width="100%" alt="Noah Temeharo, développeur web et mobile à Tahiti. Je conçois et je développe des applications web et mobiles, de la maquette aux tests.">
 
 <br>
 
-<a href="https://github.com/hunixcode/feuillet">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/feuillet-sombre.png">
-    <img alt="Feuillet, application web : une librairie en ligne avec sa boutique et son espace libraire. 254 commits en équipe de trois, 60 pull requests fusionnées, 98 fichiers de tests, 3 chaînes d'intégration continue." src="assets/feuillet-clair.png" width="100%">
-  </picture>
-</a>
+Étudiant en licence informatique à l'Université de la Polynésie française. J'aime construire une application en entier : l'interface, l'API, la base de données et les tests qui vont avec. Voici mes deux derniers projets.
 
-<br><br>
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grynd-sombre.png">
-  <img alt="Grynd, application Android de suivi de musculation hors ligne. 105 exercices animés, 36 pull requests fusionnées, 78 fichiers de tests, import et export CSV." src="assets/grynd-clair.png" width="100%">
-</picture>
+<a href="https://github.com/hunixcode/feuillet"><img src="assets/feuillet.png" width="100%" alt="Feuillet, application web de 2026 : une librairie en ligne et son outil de gestion. Équipe de trois, 254 commits, 60 pull requests. React, TypeScript, Node.js, Express, MongoDB. Tests Vitest et Playwright, trois chaînes d'intégration continue."></a>
 
-<br><br>
+<img src="assets/feuillet-ecrans.png" width="100%" alt="L'espace libraire de Feuillet : tableau de bord, stock et mouvements, réapprovisionnement et rapports.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/methode-sombre.png">
-  <img alt="Méthode : concevoir chaque écran avant de coder, fiabiliser avec des tests à chaque pull request, soigner des interfaces sobres en clair comme en sombre." src="assets/methode-clair.png" width="100%">
-</picture>
+**Feuillet** · Librairie en ligne et outil de gestion de stock, réalisés à trois en génie logiciel. [Voir le code →](https://github.com/hunixcode/feuillet)
 
-<br><br>
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/outils-sombre.png">
-  <img alt="Outils : TypeScript, React, Node.js, MongoDB, SQLite, Java, Android, Git, Docker." src="assets/outils-clair.png" width="100%">
-</picture>
+<img src="assets/grynd.png" width="100%" alt="Grynd, application Android de 2026 : notez chaque série, battez chaque record. Suivi de musculation hors ligne. En binôme, 247 commits, 36 pull requests. Java, Android, SQLite. Tests JUnit et Espresso.">
+
+<img src="assets/grynd-ecrans.png" width="100%" alt="Cinq écrans de Grynd : séance en direct, record battu, progression, calculateur de disques et thème clair.">
+
+**Grynd** · Application Android native de suivi de musculation, réalisée en binôme en programmation mobile.
+
+<br>
+
+**Outils** · TypeScript, React, Node.js, Express, MongoDB · Java, Android, SQLite · Vitest, Playwright, JUnit, Espresso · Git, Docker, GitHub Actions
